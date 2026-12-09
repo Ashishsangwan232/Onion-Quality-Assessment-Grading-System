@@ -7,7 +7,6 @@ live_snapshots/
 results_v4/
 results_v5/
 research papers/
-Claude outputs/
 tools/
 **/__pycache__/
 *.pyc
